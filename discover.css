@@ -1,0 +1,699 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0d;
+    color: #f4eee7;
+    font-family: 'Inter', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color:#f4eee7;
+}
+
+
+
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101013;
+    border-bottom: 1px solid #29292d;
+}
+
+.logo {
+    color: #f4eee7;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #bd343b;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #bdb8b3;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #d34b50;
+}
+
+.profile-btn {
+    color: white;
+    border: 1px solid #77716c;
+    padding: 12px 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: #bd343b;
+    border-color: #bd343b;
+}
+
+
+
+.discover-hero {
+    min-height: 620px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 10%;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(5,5,7,0.95),
+        rgba(5,5,7,0.65),
+        rgba(5,5,7,0.15)
+    ),
+    url("oppenhiemer.jpg")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #cf555a;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 8vw, 105px);
+    font-weight: 500;
+    line-height: 0.95;
+}
+
+.hero-content h1 span {
+    color: #c83d43;
+}
+
+.hero-description {
+    max-width: 440px;
+    color: #c0bbb6;
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 25px;
+    background: #bd343b;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #8e2229;
+    transform: translateY(-3px);
+}
+
+.hero-label {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #aaa4a0;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+
+
+.section-padding {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500;
+}
+
+.section-heading h2 span {
+    color: #bd343b;
+}
+
+.section-note {
+    color: #89848a;
+    font-size: 12px;
+}
+
+
+
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+
+
+.genre-card:hover {
+    transform: translateY(-8px);
+    border-color: #bd343b;
+}
+.genre-card {
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.genre-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        transparent,
+        rgba(189, 52, 59, 0.15)
+    );
+
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.genre-card:hover::after {
+    opacity: 1;
+}
+
+.genre-card span {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    color: #bd343b;
+    font-size: 11px;
+}
+
+.genre-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+.genre-card:hover h3 {
+    color: #d65a5e;
+    transition: 0.3s;
+}
+.genre-card p {
+    color: #aaa4a0;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.thriller {
+    background: linear-gradient(145deg, #402124, #151114);
+}
+
+.romance {
+    background: linear-gradient(145deg, #4a292f, #171115);
+}
+
+.scifi {
+    background: linear-gradient(145deg, #242c40, #111319);
+}
+
+.drama {
+    background: linear-gradient(145deg, #37312b, #151412);
+}
+
+.horror {
+    background: linear-gradient(145deg, #30272d, #111014);
+}
+
+
+
+.movies-section {
+    background: #101013;
+}
+
+.view-all {
+    color: #cf555a;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.view-all:hover {
+    color: white;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.poster {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+
+    background-position: center;
+    background-size: cover;
+
+    transition: 0.5s;
+}
+
+.poster::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 35%,
+        rgba(0,0,0,0.95)
+    );
+
+    transition: 0.4s;
+}
+
+.poster:hover {
+    transform: scale(1.035);
+}
+
+.movie-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+    font-size: 11px;
+    z-index: 2;
+}
+
+.movie-info {
+    position: absolute;
+    bottom: 20px;
+    left: 18px;
+    right: 15px;
+    z-index: 2;
+
+    transform: translateY(10px);
+    transition: 0.4s;
+}
+
+.poster:hover .movie-info {
+    transform: translateY(0);
+}
+
+.movie-info span {
+    color: #e36a6e;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.movie-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.movie-info p {
+    color: #c4bfbb;
+    font-size: 10px;
+}
+
+
+
+.poster-one {
+    background-image: url("https://www.originalfilmart.com/cdn/shop/products/interstellar_2014_advance_original_film_art_682852f2-23f6-46de-a1db-4029d5b6f0b4.jpg?v=1574284010&width=1200");
+}
+
+.poster-two {
+    background-image: url("images.jpg");
+}
+
+.poster-three {
+    background-image: url("https://i.natgeofe.com/n/e0ab7c0b-e35e-4ecf-9384-df2ef87f9ea3/la-la-land-movie-poster.jpg");
+}
+
+.poster-four {
+    background-image: url("https://thumbnails.thecrimson.com/photos/2022/03/28/202438_1355231.jpg.1012x1500_q95_crop-smart_upscale.jpg");
+}
+
+
+.editor-section {
+    min-height: 470px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    background: #171316;
+}
+
+.editor-image {
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        rgba(15,12,15,0.2)
+    ),
+    url("28364.jpg")
+    center/cover;
+}
+
+.editor-content {
+    padding: 75px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.editor-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.editor-content h2 span {
+    color: #bd343b;
+}
+
+.editor-content > p:not(.eyebrow) {
+    color: #aaa4a0;
+    font-size: 12px;
+    line-height: 2;
+    margin-top: 25px;
+    max-width: 390px;
+}
+
+.editor-btn {
+    align-self: flex-start;
+    margin-top: 30px;
+    padding: 15px 20px;
+    border: 1px solid #bd343b;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.editor-btn:hover {
+    background: #bd343b;
+}
+
+
+
+
+.hidden-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hidden-img {
+    height: 230px;
+    background-position: center;
+    background-size: cover;
+    transition: 0.4s;
+}
+
+.hidden-card {
+    overflow: hidden;
+}
+
+.hidden-card:hover .hidden-img {
+    transform: scale(1.04);
+}
+
+.hidden-one {
+    background-image: url("thumb-1920-1130051.jpg");
+}
+
+.hidden-two {
+    background-image: url("movie-fight-club-brad-pitt-edward-norton-wallpaper-preview.jpg");
+}
+
+.hidden-three {
+    background-image: url("thumb-1920-500597.jpg");
+}
+
+.hidden-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.hidden-card p {
+    color: #918b8d;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+
+
+.footer {
+    background: #101013;
+    border-top: 1px solid #303035;
+
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.footer > p {
+    color: #8f898a;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    color: #aaa4a0;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.footer-links a:hover {
+    color: #bd343b;
+}
+
+.footer .copyright {
+    font-size: 9px;
+    color: #68656a;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .genre-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .poster {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        padding: 22px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .discover-hero {
+        min-height: 550px;
+        padding: 80px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 65px;
+    }
+
+    .section-padding {
+        padding: 65px 6%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .genre-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .movie-grid {
+        gap: 15px;
+    }
+
+    .poster {
+        height: 270px;
+    }
+
+    .movie-info h3 {
+        font-size: 20px;
+    }
+
+    .editor-section {
+        grid-template-columns: 1fr;
+    }
+
+    .editor-image {
+        min-height: 280px;
+    }
+
+    .editor-content {
+        padding: 55px 8%;
+    }
+
+    .hidden-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hidden-img {
+        height: 250px;
+    }
+
+    .hero-label {
+        font-size: 8px;
+    }
+
+}
+
+
+
+.movie-card {
+    overflow: hidden;
+    background: #111113;
+}
+
+.poster {
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+
+    background-position: center;
+    background-size: cover;
+
+    border: 1px solid #292326;
+
+    transition: transform 0.6s ease;
+}
+
+.poster::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(5,5,7,0.98) 0%,
+        rgba(5,5,7,0.55) 35%,
+        transparent 75%
+    );
+
+    z-index: 1;
+}
+
+.movie-card:hover .poster {
+    transform: scale(1.04);
+}
+
+.movie-info {
+    z-index: 2;
+    bottom: 22px;
+    left: 18px;
+    right: 15px;
+}
+
+.movie-info h3 {
+    color: #f4eee7;
+    letter-spacing: 1px;
+}
+
+.movie-meta {
+    color: #d65a5e !important;
+    font-size: 10px !important;
+    margin: 6px 0;
+}
+
+.movie-number {
+    color: #ffffff;
+    background: rgba(189,52,59,0.85);
+    padding: 7px 10px;
+}

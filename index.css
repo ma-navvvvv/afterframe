@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0d;
+    color: #f4eee7;
+    font-family: 'Inter', sans-serif;
+}
+
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #f4eee7;
+    text-decoration: none;
+    text-decoration: underline;
+}
+
+.logo span {
+    color: #bd343b;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d2ceca;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #bd343b;
+}
+
+.login-btn {
+    color: #f4eee7;
+    border: 1px solid #77716c;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #bd343b;
+    border-color: #bd343b;
+}
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 120px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5,5,7,0.95) 0%,
+            rgba(5,5,7,0.80) 30%,
+            rgba(5,5,7,0.15) 70%
+        ),
+        url("wp5261265-marvel-laptop-wallpapers.jpg");
+
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+}
+
+
+
+.hero-content {
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 7vw, 95px);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #bd343b;
+}
+
+.hero .description {
+    max-width: 420px;
+    color: #e0dcd7;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+
+.eyebrow {
+    color: #c54a4e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 28px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 9vw, 115px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -2px;
+}
+
+h1 span {
+    color: #bd343b;
+}
+
+.description {
+    max-width: 440px;
+    color: #c0bbb6;
+    font-size: 14px;
+    line-height: 2;
+    margin-top: 28px;
+}
+
+.explore-btn {
+    display: inline-flex;
+    gap: 35px;
+    align-items: center;
+    margin-top: 35px;
+    padding: 17px 25px;
+    background: #bd343b;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #8e2229;
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #aaa29b;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 20px 35px;
+    }
+
+    .hero {
+        padding-left: 45px;
+        padding-right: 45px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 22px;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 25px;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+    }
+
+    .hero p {
+        font-size: 13px;
+        max-width: 100%;
+    }
+
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 38px;
+    }
+
+    .footer {
+        padding: 35px 22px;
+        text-align: center;
+    }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .sign-in {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+}
